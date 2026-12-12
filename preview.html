@@ -1,0 +1,1804 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101216">
+<meta name="description" content="Tohnna Corporation is an Indian technology company building software, digital products and innovative solutions for tomorrow.">
+<title>Tohnna Corporation | Proudly Indian. Built for Tomorrow.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #101216;
+  --dark: #171a20;
+  --white: #ffffff;
+  --paper: #f7f7f5;
+  --muted: #888d97;
+  --line: #e5e5e2;
+  --blue: #405cf5;
+  --saffron: #ff9933;
+  --green: #138808;
+  --font: 'DM Sans', sans-serif;
+  --heading: 'Space Grotesk', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--paper);
+  color: var(--black);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(16,18,22,.96);
+  backdrop-filter: blur(15px);
+}
+
+nav {
+  height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-family: var(--heading);
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.logo span {
+  color: var(--saffron);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #c3c5cb;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.nav-links .contact-link {
+  padding: 12px 19px;
+  background: white;
+  color: var(--black);
+  border-radius: 3px;
+  font-weight: 700;
+}
+
+.menu-btn {
+  display: none;
+  color: white;
+  background: none;
+  border: 0;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  background: var(--black);
+  color: white;
+  padding: 105px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 50%;
+  right: -180px;
+  top: 40px;
+  box-shadow: 0 0 0 70px rgba(255,255,255,.015),
+              0 0 0 140px rgba(255,255,255,.012);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 55px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.eyebrow .dot {
+  width: 8px;
+  height: 8px;
+  background: var(--saffron);
+  border-radius: 50%;
+}
+
+.hero h1 {
+  font-family: var(--heading);
+  font-size: clamp(55px, 7vw, 88px);
+  line-height: 1.03;
+  letter-spacing: -6px;
+  margin: 29px 0;
+}
+
+.hero h1 .highlight {
+  background: linear-gradient(90deg, var(--saffron), white 48%, #60bb5d);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-desc {
+  color: #a9adb7;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 510px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 35px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 22px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.btn-white {
+  background: white;
+  color: var(--black);
+}
+
+.btn-white:hover {
+  background: var(--saffron);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border-color: #454850;
+  color: white;
+}
+
+.btn-outline:hover {
+  border-color: white;
+}
+
+/* HERO BRAND ART */
+
+.hero-art {
+  min-height: 390px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.brand-symbol {
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  position: relative;
+  animation: rotate 30s linear infinite;
+}
+
+.brand-symbol::before {
+  content: "";
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 50%;
+  position: absolute;
+}
+
+.brand-symbol::after {
+  content: "T";
+  font-family: var(--heading);
+  font-size: 110px;
+  font-weight: 700;
+  color: white;
+  animation: rotateBack 30s linear infinite;
+}
+
+.flag-line {
+  position: absolute;
+  width: 290px;
+  height: 3px;
+  background: linear-gradient(90deg,
+    var(--saffron) 0 33.33%,
+    white 33.33% 66.66%,
+    var(--green) 66.66%);
+  transform: rotate(-35deg);
+  opacity: .9;
+}
+
+.art-caption {
+  position: absolute;
+  bottom: 5px;
+  color: #888d97;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rotateBack {
+  to { transform: rotate(-360deg); }
+}
+
+/* INDIA STRIP */
+
+.india-strip {
+  background: white;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.india-strip-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.india-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.flag {
+  display: flex;
+  flex-direction: column;
+  width: 28px;
+  height: 19px;
+  overflow: hidden;
+  border-radius: 1px;
+}
+
+.flag span {
+  height: 33.33%;
+}
+
+.flag span:nth-child(1) { background: var(--saffron); }
+.flag span:nth-child(2) { background: white; }
+.flag span:nth-child(3) { background: var(--green); }
+
+.india-strip p {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .5px;
+}
+
+/* GENERAL SECTIONS */
+
+section:not(.hero) {
+  padding: 105px 0;
+}
+
+.section-label {
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-family: var(--heading);
+  font-size: clamp(37px, 5vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+  margin-top: 18px;
+}
+
+.section-description {
+  max-width: 410px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 35px;
+  margin-bottom: 55px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.about-copy h3 {
+  font-family: var(--heading);
+  font-size: 33px;
+  letter-spacing: -1.5px;
+  line-height: 1.3;
+  margin-bottom: 25px;
+}
+
+.about-copy p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 15px;
+}
+
+.about-panel {
+  background: var(--black);
+  color: white;
+  padding: 43px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-panel .big-number {
+  font-family: var(--heading);
+  font-size: 70px;
+  letter-spacing: -5px;
+  color: var(--saffron);
+}
+
+.about-panel h3 {
+  font-family: var(--heading);
+  font-size: 26px;
+  margin: 10px 0 15px;
+}
+
+.about-panel p {
+  color: #a9adb7;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.about-panel .mini-flag {
+  margin-top: 35px;
+  display: flex;
+  gap: 5px;
+}
+
+.about-panel .mini-flag span {
+  width: 45px;
+  height: 3px;
+}
+
+.about-panel .mini-flag span:nth-child(1) { background: var(--saffron); }
+.about-panel .mini-flag span:nth-child(2) { background: white; }
+.about-panel .mini-flag span:nth-child(3) { background: var(--green); }
+
+/* INDIA MISSION */
+
+.india-mission {
+  background: #f0eee9;
+  position: relative;
+  overflow: hidden;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.mission-copy h2 {
+  font-family: var(--heading);
+  font-size: clamp(42px,5vw,62px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+  margin: 23px 0;
+}
+
+.mission-copy h2 span {
+  color: #d77a22;
+}
+
+.mission-copy p {
+  color: #73736e;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.mission-visual {
+  min-height: 360px;
+  background: var(--black);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 38px;
+  position: relative;
+  overflow: hidden;
+}
+
+.mission-visual::after {
+  content: "INDIA";
+  position: absolute;
+  font-family: var(--heading);
+  font-size: 100px;
+  font-weight: 700;
+  letter-spacing: -8px;
+  color: rgba(255,255,255,.045);
+  right: -12px;
+  top: 110px;
+}
+
+.mission-visual .mission-tag {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #aaa;
+}
+
+.mission-visual h3 {
+  position: relative;
+  z-index: 2;
+  font-family: var(--heading);
+  font-size: 36px;
+  line-height: 1.2;
+  max-width: 340px;
+}
+
+.mission-visual .three-colours {
+  display: flex;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.three-colours span {
+  height: 4px;
+  width: 52px;
+}
+
+.three-colours span:nth-child(1) { background: var(--saffron); }
+.three-colours span:nth-child(2) { background: white; }
+.three-colours span:nth-child(3) { background: var(--green); }
+
+/* SERVICES */
+
+.services {
+  background: white;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  border-left: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+}
+
+.service {
+  padding: 30px 24px;
+  min-height: 230px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: .3s;
+}
+
+.service:hover {
+  background: #f6f7ff;
+}
+
+.service-icon {
+  color: var(--blue);
+  font-size: 27px;
+  margin-bottom: 40px;
+}
+
+.service h3 {
+  font-family: var(--heading);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.service p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+/* PROJECTS */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 25px;
+}
+
+.project {
+  background: white;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: .35s;
+}
+
+.project:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0,0,0,.07);
+}
+
+.project-cover {
+  height: 255px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-cover.emaindi {
+  background: #111923;
+  color: white;
+}
+
+.project-cover.toss {
+  background: #15181f;
+  color: white;
+}
+
+.project-cover.heamin {
+  background: #eaf0e9;
+  color: #214735;
+}
+
+.project-cover.next {
+  background: #e9edff;
+  color: #3458f5;
+}
+
+.project-logo {
+  font-family: var(--heading);
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -3px;
+  position: relative;
+  z-index: 2;
+}
+
+.project-cover.emaindi .project-logo {
+  color: white;
+}
+
+.project-cover.emaindi::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+}
+
+.project-cover.emaindi::after {
+  content: "";
+  position: absolute;
+  height: 4px;
+  width: 170px;
+  bottom: 48px;
+  left: calc(50% - 85px);
+  background: linear-gradient(90deg,
+    var(--saffron) 0 33.33%,
+    white 33.33% 66.66%,
+    var(--green) 66.66%);
+}
+
+.project-cover.toss::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(255,255,255,.2);
+  transform: rotate(45deg);
+}
+
+.project-cover.heamin::after,
+.project-cover.next::after {
+  content: "";
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  opacity: .12;
+}
+
+.project-cover small {
+  position: absolute;
+  bottom: 17px;
+  left: 22px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  opacity: .7;
+}
+
+.project-cover.emaindi small {
+  bottom: 18px;
+}
+
+.project-info {
+  padding: 27px;
+}
+
+.project-category {
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.project-info h3 {
+  font-family: var(--heading);
+  font-size: 26px;
+  letter-spacing: -1px;
+  margin: 12px 0;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* EMAINDI FEATURE */
+
+.emaindi-feature {
+  background: var(--black);
+  color: white;
+  padding: 0 !important;
+}
+
+.emaindi-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.emaindi-copy .made-india {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #e7e8ec;
+  border: 1px solid #444850;
+  padding: 12px 15px;
+}
+
+.emaindi-copy .made-india .flag {
+  width: 23px;
+  height: 15px;
+}
+
+.emaindi-copy h2 {
+  font-family: var(--heading);
+  font-size: clamp(43px,5vw,65px);
+  letter-spacing: -3px;
+  line-height: 1.08;
+  margin: 28px 0;
+}
+
+.emaindi-copy h2 span {
+  color: var(--saffron);
+}
+
+.emaindi-copy p {
+  font-size: 14px;
+  color: #a7abb5;
+  line-height: 2;
+  max-width: 480px;
+}
+
+.emaindi-copy .btn {
+  margin-top: 30px;
+}
+
+.emaindi-art {
+  min-height: 360px;
+  background: #1a202b;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.emaindi-art::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 1px solid #414958;
+  border-radius: 50%;
+  box-shadow: 0 0 0 45px rgba(255,255,255,.025),
+              0 0 0 90px rgba(255,255,255,.02);
+}
+
+.emaindi-art h3 {
+  font-family: var(--heading);
+  font-size: 52px;
+  letter-spacing: -4px;
+  position: relative;
+  z-index: 2;
+}
+
+.emaindi-art .india-mark {
+  position: absolute;
+  bottom: 27px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a6aab3;
+}
+
+/* VISION */
+
+.vision {
+  background: #e9edff;
+  text-align: center;
+}
+
+.vision .section-label {
+  color: var(--blue);
+}
+
+.vision h2 {
+  font-family: var(--heading);
+  font-size: clamp(43px,6vw,70px);
+  line-height: 1.1;
+  letter-spacing: -4px;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.vision h2 span {
+  color: var(--blue);
+}
+
+.vision p {
+  max-width: 620px;
+  margin: auto;
+  color: #727b98;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 80px;
+}
+
+.contact-copy h2 {
+  font-family: var(--heading);
+  font-size: 50px;
+  letter-spacing: -3px;
+  line-height: 1.1;
+  margin: 22px 0;
+}
+
+.contact-copy p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.contact-form {
+  display: grid;
+  gap: 19px;
+}
+
+.field {
+  display: grid;
+  gap: 9px;
+}
+
+.field label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid var(--line);
+  background: white;
+  outline: none;
+  font-size: 13px;
+  border-radius: 2px;
+  transition: .2s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--blue);
+}
+
+.field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  background: var(--black);
+  color: white;
+}
+
+.contact-form button:hover {
+  background: var(--blue);
+}
+
+.form-note {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--black);
+  color: white;
+  padding: 65px 0 25px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 45px;
+  padding-bottom: 50px;
+}
+
+.footer-brand h2 {
+  font-family: var(--heading);
+  font-size: 34px;
+  letter-spacing: -2px;
+}
+
+.footer-brand h2 span {
+  color: var(--saffron);
+}
+
+.footer-brand p {
+  color: #9297a2;
+  font-size: 12px;
+  margin-top: 13px;
+}
+
+.footer-brand .footer-origin {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  color: #c3c6cd;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 65px;
+}
+
+.footer-links h4 {
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.footer-links a {
+  display: block;
+  color: #a1a5af;
+  font-size: 12px;
+  margin: 13px 0;
+  transition: .2s;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid #30333a;
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: #858a95;
+  font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .hero-grid,
+  .about-grid,
+  .mission-grid,
+  .emaindi-inner,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-art {
+    min-height: 320px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about-grid,
+  .mission-grid,
+  .emaindi-inner,
+  .contact-grid {
+    gap: 40px;
+  }
+}
+
+@media(max-width: 650px) {
+  .container {
+    width: 90%;
+  }
+
+  nav {
+    height: 68px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    background: var(--black);
+    padding: 25px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    border-top: 1px solid #30333a;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 80px 0;
+  }
+
+  .hero h1 {
+    font-size: 57px;
+    letter-spacing: -4px;
+  }
+
+  .hero-art {
+    min-height: 270px;
+  }
+
+  .brand-symbol {
+    width: 170px;
+    height: 170px;
+  }
+
+  .brand-symbol::before {
+    width: 120px;
+    height: 120px;
+  }
+
+  .brand-symbol::after {
+    font-size: 85px;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-description {
+    margin-top: 18px;
+  }
+
+  section:not(.hero) {
+    padding: 75px 0;
+  }
+
+  .service-grid,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service {
+    min-height: 185px;
+  }
+
+  .project-cover {
+    height: 210px;
+  }
+
+  .mission-visual {
+    min-height: 300px;
+    padding: 28px;
+  }
+
+  .emaindi-inner {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .emaindi-art {
+    min-height: 270px;
+  }
+
+  .emaindi-art h3 {
+    font-size: 43px;
+  }
+
+  .vision h2 {
+    letter-spacing: -2px;
+  }
+
+  .contact-copy h2 {
+    font-size: 43px;
+  }
+
+  .footer-links {
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">tohnna<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#india">Our Roots</a>
+        <a href="#services">Expertise</a>
+        <a href="#projects">Products</a>
+        <a href="#contact" class="contact-link">Get in Touch ↗</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="reveal">
+      <div class="eyebrow">
+        <span class="dot"></span>
+        An Indian Technology Company
+      </div>
+
+      <h1>
+        Born in India.<br>
+        Built for<br>
+        <span class="highlight">Tomorrow.</span>
+      </h1>
+
+      <p class="hero-desc">
+        We believe India has the talent, ideas and ambition
+        to create technologies that matter.
+        At Tohnna, we turn curiosity into software,
+        digital products and meaningful innovation.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-white">
+          Explore our products ↗
+        </a>
+
+        <a href="#about" class="btn btn-outline">
+          Discover Tohnna
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-art reveal">
+      <div class="brand-symbol"></div>
+      <div class="flag-line"></div>
+      <div class="art-caption">INDIAN ROOTS · GLOBAL AMBITION</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INDIAN IDENTITY -->
+
+<div class="india-strip">
+  <div class="container india-strip-inner">
+
+    <div class="india-identity">
+      <div class="flag">
+        <span></span><span></span><span></span>
+      </div>
+      Proudly rooted in India
+    </div>
+
+    <p>INDIAN IDEAS. INDIAN INNOVATION. GLOBAL POSSIBILITIES.</p>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="about-copy reveal">
+      <div class="section-label">01 / ABOUT TOHNNA</div>
+
+      <h3>Technology is not just what we build. It is what we believe in.</h3>
+
+      <p>
+        Tohnna Corporation is an independent Indian technology
+        company focused on software development, digital products,
+        artificial intelligence and emerging technologies.
+      </p>
+
+      <p>
+        Our goal is to explore ideas, solve problems and develop
+        products that can make a meaningful difference.
+      </p>
+
+      <p>
+        We believe Indian companies should not only adopt
+        technology created elsewhere, but also contribute
+        original products and innovations of their own.
+      </p>
+    </div>
+
+    <div class="about-panel reveal">
+      <div class="big-number">01.</div>
+
+      <h3>Think Indian. Build Beyond Boundaries.</h3>
+
+      <p>
+        Our roots give us our identity.
+        Our curiosity gives us direction.
+        Our ambition takes us forward.
+      </p>
+
+      <div class="mini-flag">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INDIA MISSION -->
+
+<section class="india-mission" id="india">
+  <div class="container mission-grid">
+
+    <div class="mission-copy reveal">
+      <div class="section-label">02 / OUR INDIAN IDENTITY</div>
+
+      <h2>
+        Made in India.<br>
+        <span>Made for the World.</span>
+      </h2>
+
+      <p>
+        We are proud of our Indian roots.
+        We believe in building homegrown technology,
+        encouraging Indian innovation and contributing
+        to the country's growing digital ecosystem.
+      </p>
+
+      <p style="margin-top:18px">
+        From communication platforms to software and
+        future technologies, we want to create products
+        that carry an Indian identity and serve people everywhere.
+      </p>
+    </div>
+
+    <div class="mission-visual reveal">
+      <div class="mission-tag">OUR PHILOSOPHY / INDIA</div>
+
+      <h3>
+        Not just using technology.
+        Creating it.
+      </h3>
+
+      <div>
+        <div class="three-colours">
+          <span></span><span></span><span></span>
+        </div>
+        <div style="font-size:10px;letter-spacing:2px;color:#aaa;margin-top:13px">
+          INNOVATION STARTS WITH AN IDEA.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-label">03 / OUR EXPERTISE</div>
+        <h2 class="section-title">What we<br>create.</h2>
+      </div>
+
+      <p class="section-description">
+        We work across technology and engineering
+        to turn ideas into useful digital products
+        and solutions.
+      </p>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service reveal">
+        <div class="service-icon">⌘</div>
+        <h3>Software Development</h3>
+        <p>Building software applications, platforms and digital systems.</p>
+      </div>
+
+      <div class="service reveal">
+        <div class="service-icon">◈</div>
+        <h3>Artificial Intelligence</h3>
+        <p>Exploring intelligent systems, AI applications and automation.</p>
+      </div>
+
+      <div class="service reveal">
+        <div class="service-icon">▤</div>
+        <h3>Web Development</h3>
+        <p>Creating accessible, responsive and modern web experiences.</p>
+      </div>
+
+      <div class="service reveal">
+        <div class="service-icon">↗</div>
+        <h3>Digital Innovation</h3>
+        <p>Developing new ideas and technology-led digital experiences.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section id="projects">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-label">04 / OUR PRODUCTS</div>
+        <h2 class="section-title">Built with ideas.<br>Driven by purpose.</h2>
+      </div>
+
+      <p class="section-description">
+        Every product starts with a problem,
+        an idea and the willingness to build something better.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- EMAINDI -->
+
+      <article class="project reveal">
+
+        <div class="project-cover emaindi">
+          <div class="project-logo">EMAINDI.</div>
+          <small>AN INDIAN-MADE DIGITAL PRODUCT</small>
+        </div>
+
+        <div class="project-info">
+          <div class="project-category">01 — Communication Technology</div>
+
+          <h3>EMAINDI</h3>
+
+          <p>
+            An Indian-made communication platform developed
+            under Tohnna Corporation. Built around the idea
+            of connecting people through digital communication.
+          </p>
+
+          <a class="project-link"
+             href="https://emaindi-down.vercel.app/"
+             target="_blank" rel="noopener noreferrer">
+             Discover Emaindi ↗
+          </a>
+        </div>
+
+      </article>
+
+      <!-- TOSS -->
+
+      <article class="project reveal">
+
+        <div class="project-cover toss">
+          <div class="project-logo">TOSS.</div>
+          <small>COMPUTING / RESEARCH</small>
+        </div>
+
+        <div class="project-info">
+          <div class="project-category">02 — Operating Systems</div>
+
+          <h3>Tohnna Operating System Software</h3>
+
+          <p>
+            An operating-system research initiative
+            exploring the possibilities of developing
+            a computing environment under the Tohnna ecosystem.
+          </p>
+
+          <a class="project-link" href="#contact">
+            Discuss TOSS ↗
+          </a>
+        </div>
+
+      </article>
+
+      <!-- HEAMIN -->
+
+      <article class="project reveal">
+
+        <div class="project-cover heamin">
+          <div class="project-logo">HEAMIN.</div>
+          <small>HEALTH / WELLNESS TECHNOLOGY</small>
+        </div>
+
+        <div class="project-info">
+          <div class="project-category">03 — Health Technology</div>
+
+          <h3>Heamin</h3>
+
+          <p>
+            A digital health companion designed to help
+            users record and monitor personal health information.
+          </p>
+
+          <a class="project-link"
+             href="https://heamin-tohnna.vercel.app/"
+             target="_blank" rel="noopener noreferrer">
+             Explore Heamin ↗
+          </a>
+        </div>
+
+      </article>
+
+      <!-- FUTURE -->
+
+      <article class="project reveal">
+
+        <div class="project-cover next">
+          <div class="project-logo">NEXT.</div>
+          <small>FUTURE / EXPERIMENTATION</small>
+        </div>
+
+        <div class="project-info">
+          <div class="project-category">04 — Future Technologies</div>
+
+          <h3>More to Come</h3>
+
+          <p>
+            Our journey continues through experimentation,
+            engineering, research and the development
+            of new digital products.
+          </p>
+
+          <a class="project-link" href="#contact">
+            Connect with us ↗
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- EMAINDI SPOTLIGHT -->
+
+<section class="emaindi-feature" id="emaindi">
+  <div class="container emaindi-inner">
+
+    <div class="emaindi-copy reveal">
+
+      <div class="made-india">
+        <div class="flag">
+          <span></span><span></span><span></span>
+        </div>
+        MADE IN INDIA
+      </div>
+
+      <h2>
+        An Indian idea.<br>
+        <span>Our own creation.</span>
+      </h2>
+
+      <p>
+        EMAINDI represents our belief that India can
+        create and develop its own digital products.
+        It is part of our journey towards building
+        homegrown technology with a global outlook.
+      </p>
+
+      <a href="https://emaindi-down.vercel.app/"
+         target="_blank" rel="noopener noreferrer"
+         class="btn btn-white">
+        Visit EMAINDI ↗
+      </a>
+
+    </div>
+
+    <div class="emaindi-art reveal">
+      <h3>EMAINDI.</h3>
+      <div class="india-mark">PROUDLY INDIAN · DIGITALLY CONNECTED</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- VISION -->
+
+<section class="vision">
+  <div class="container reveal">
+
+    <div class="section-label">05 / OUR VISION</div>
+
+    <h2>
+      From India to the world.
+      <span>One innovation at a time.</span>
+    </h2>
+
+    <p>
+      We want to be part of an India that creates,
+      engineers and exports meaningful technology.
+      Our ambition is to build products that go beyond
+      borders while remaining proud of where they began.
+    </p>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-copy reveal">
+      <div class="section-label">06 / CONTACT</div>
+
+      <h2>
+        Have an idea?<br>
+        Let's build it.
+      </h2>
+
+      <p>
+        Have a project, a collaboration opportunity
+        or an idea worth exploring?
+        Get in touch with Tohnna.
+      </p>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" type="text"
+               placeholder="Enter your name" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input id="email" type="email"
+               placeholder="you@example.com" required>
+      </div>
+
+      <div class="field">
+        <label for="subject">Subject</label>
+        <select id="subject" required>
+          <option value="">Choose a topic</option>
+          <option>Software Development</option>
+          <option>AI and Automation</option>
+          <option>Product Collaboration</option>
+          <option>EMAINDI</option>
+          <option>Business Enquiry</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="message">Your message</label>
+        <textarea id="message"
+                  placeholder="Tell us about your idea..."
+                  required></textarea>
+      </div>
+
+      <button class="btn" type="submit">
+        Prepare Email ↗
+      </button>
+
+      <p class="form-note">
+        Your email application will open with your enquiry prepared.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <h2>tohnna<span>.</span></h2>
+
+        <p>Technology for Tomorrow.</p>
+
+        <div class="footer-origin">
+          <div class="flag">
+            <span></span><span></span><span></span>
+          </div>
+          PROUDLY ROOTED IN INDIA
+        </div>
+      </div>
+
+      <div class="footer-links">
+
+        <div>
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#india">Our Identity</a>
+          <a href="#services">Expertise</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+          <h4>Products</h4>
+          <a href="https://emaindi-down.vercel.app/" target="_blank" rel="noopener noreferrer">EMAINDI</a>
+          <a href="#projects">TOSS</a>
+          <a href="https://heamin-tohnna.vercel.app/" target="_blank" rel="noopener noreferrer">HEAMIN</a>
+        </div>
+
+        <div>
+          <h4>Connect</h4>
+          <a href="https://github.com/rachvi47"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="#contact">Get in Touch</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Tohnna Corporation. All rights reserved.</p>
+      <p>Designed with purpose. Built with ambition. 🇮🇳</p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  const open = navLinks.classList.toggle("active");
+  menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.textContent = open ? "×" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// SCROLL REVEAL
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// CONTACT FORM
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value;
+  const message = document.getElementById("message").value.trim();
+
+  const recipient = "YOUR_EMAIL@example.com";
+
+  const body =
+`Name: ${name}
+Email: ${email}
+Subject: ${subject}
+
+Message:
+${message}`;
+
+  const mailto =
+    "mailto:" + recipient +
+    "?subject=" + encodeURIComponent("Tohnna Website Enquiry: " + subject) +
+    "&body=" + encodeURIComponent(body);
+
+  window.location.href = mailto;
+
+});
+
+</script>
+
+</body>
+</html>
